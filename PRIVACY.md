@@ -1,12 +1,14 @@
 # Privacy
 
-Updated 15 November 2026
+Updated 31 December 2026
 
 AlbertCode SWE Agent runs on your machine, with no account to sign in to. **Your code, your
 prompts and your files are never sent to us.** From version 1.56.0, AlbertCode sends an anonymous
 usage count, so we know how many people install and use it. A count has no ID and nothing about you
 or your code, we keep it private, and you can turn counting off. See
 [Anonymous usage counts](#anonymous-usage-counts).
+
+In this notice, "we" and "us" mean Huy Nguyen, the individual who develops AlbertCode.
 
 This notice covers the AlbertCode apps: the installers, the `albertcode` command and service, the
 terminal and browser interfaces, AlbertCode for editors and the VS Code extension. The website
@@ -30,7 +32,7 @@ needs it:
 
 Each provider and service handles what it receives under its own terms. Read your model provider's
 data-use policy before sending it private code. If you want no code to leave your machine, use a
-local model.
+local model, and don't add MCP servers that run elsewhere.
 
 ## Anonymous usage counts
 

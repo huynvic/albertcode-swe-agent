@@ -229,6 +229,15 @@ When an organisation runs AlbertCode as a shared service, some protections work 
 - **A PostgreSQL database is protected by its own access controls**, not by AlbertCode's folder
   permissions.
 
+## Responsible use
+
+AlbertCode SWE is intended for use with information and systems that users are authorised to access.
+Users are responsible for complying with applicable privacy, security, intellectual property and
+organisational requirements.
+
+Users should avoid processing confidential, classified, restricted or sensitive information without
+appropriate authorisation, safeguards and approved infrastructure.
+
 ## Reporting a problem
 
 If you find a security problem, please report it privately, as [SECURITY.md](../SECURITY.md)

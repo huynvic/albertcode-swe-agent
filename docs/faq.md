@@ -2,7 +2,7 @@
 
 ## Is AlbertCode open source?
 
-No. AlbertCode SWE Agent is a proprietary product. This repository is its public home, and these
+No. AlbertCode SWE Agent is proprietary software. This repository is its public home, and these
 parts of it are open to contributions:
 
 | In this repository | Not in this repository |
@@ -18,8 +18,8 @@ parts of it are open to contributions:
 To the model provider you choose, because the model needs to read the code to work on it. A task
 can also search the web, read documentation pages, and use MCP servers you added, each with only
 what that step needs; AlbertCode asks before reading a site you did not link to. AlbertCode has no
-account to sign in to, and never sends your code to us. With a local model, your
-code never leaves your machine. See [PRIVACY.md](../PRIVACY.md).
+account to sign in to, and never sends your code to us. With a local model, and no
+MCP servers that run elsewhere, your code stays on your machine. See [PRIVACY.md](../PRIVACY.md).
 
 ## Does AlbertCode collect usage data?
 
@@ -53,9 +53,19 @@ With a local model, yes, once installed. Installing needs the network, and so do
 
 ## What does it cost?
 
-Nothing. AlbertCode is free to install and use, including at work, under its
-[End User Licence Agreement](https://github.com/huynvic/albertcode-swe-agent/blob/main/EULA.md). It doesn't charge for model usage: you use your own provider
-account, under that provider's terms, or a local model.
+AlbertCode SWE is currently available without a platform access fee. Users independently configure
+their preferred AI model providers through the Bring Your Own Key (BYOK) approach. Third-party
+provider charges may apply.
+
+You can also use a local model. The
+[End User Licence Agreement](https://github.com/huynvic/albertcode-swe-agent/blob/main/EULA.md) covers use at work.
+
+## Who makes it?
+
+AlbertCode SWE is an independent personal AI research and software engineering project created by
+Huy Nguyen in Australia, exploring autonomous coding agents, governed autonomy, software
+verification and human-in-the-loop artificial intelligence. See
+[Project Independence](https://github.com/huynvic/albertcode-swe-agent#project-independence).
 
 ## Who is responsible for the code it writes?
 

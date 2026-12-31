@@ -1,12 +1,32 @@
 # Disclaimer
 
-Updated 13 November 2026
+Updated 31 December 2026
 
 This disclaimer applies to AlbertCode SWE Agent ("AlbertCode"), its documentation, this repository and the
 website www.albertcode.dev. It explains, in plain words, what AlbertCode and its information can and cannot
 promise. Your use of AlbertCode itself is governed by the
 [End User Licence Agreement](https://github.com/huynvic/albertcode-swe-agent/blob/main/EULA.md); if this
 disclaimer and that agreement differ, the agreement applies.
+
+## Project Independence
+
+AlbertCode SWE is an independent personal project developed by Huy Nguyen in his private capacity.
+
+Development is undertaken during personal time, using personally owned equipment and privately
+funded resources.
+
+The project is pursued as a personal interest in artificial intelligence, software engineering,
+independent research, technical experimentation and knowledge sharing.
+
+AlbertCode SWE is developed independently of the creator's professional employment. It does not
+represent the views, policies, activities or official position of any employer, government agency or
+institution.
+
+No employer or institutional affiliation, endorsement, sponsorship or authorisation is expressed or
+implied.
+
+All published technical findings, implementations, experiments and evaluations are attributable to
+the individual creator unless otherwise acknowledged.
 
 ## AI can be wrong
 
@@ -19,6 +39,15 @@ responsible for the changes you accept, the commands you approve, and what you s
 connect. Do not rely on AlbertCode's output without independent human review where an error could cause
 injury, death, significant financial loss, or damage to property or the environment.
 
+## Responsible use
+
+AlbertCode SWE is intended for use with information and systems that users are authorised to access.
+Users are responsible for complying with applicable privacy, security, intellectual property and
+organisational requirements.
+
+Users should avoid processing confidential, classified, restricted or sensitive information without
+appropriate authorisation, safeguards and approved infrastructure.
+
 ## Not professional advice
 
 AlbertCode, its documentation and this website give general information about software. They are not legal,
@@ -29,8 +58,8 @@ own obligations, and for getting professional advice where you need it.
 
 ## No warranty, and the rights the law keeps
 
-AlbertCode is free. To the extent the law allows, it is provided "as is", without any warranty, and our
-liability is limited, as set out in sections 10 to 12 of the
+AlbertCode is currently available without a platform access fee. To the extent the law allows, it is
+provided "as is", without any warranty, and our liability is limited, as set out in sections 10 to 12 of the
 [End User Licence Agreement](https://github.com/huynvic/albertcode-swe-agent/blob/main/EULA.md). Nothing in
 this disclaimer or that agreement excludes, restricts or modifies any right or remedy you have under the
 Australian Consumer Law, or any other law, that cannot be excluded, restricted or modified.
@@ -47,7 +76,7 @@ AlbertCode includes open-source software, licensed under its own terms and liste
 
 ## Names and trademarks
 
-AlbertCode is independently developed. It is not affiliated with, endorsed by or sponsored by the makers of
+AlbertCode is not affiliated with, endorsed by or sponsored by the makers of
 the editors, models, services and tools it works with, or that this repository and website mention, such as
 Visual Studio Code, Cursor, Windsurf, VSCodium, Zed, JetBrains IDEs, Neovim, Emacs, Sublime Text, GitHub,
 OpenAI, Anthropic, Ollama or LM Studio. Their names and trademarks belong to their owners, and are used only
@@ -57,7 +86,8 @@ to say what AlbertCode works with.
 
 Examples, screenshots, recorded sessions, interactive demonstrations and benchmark descriptions show how
 AlbertCode works. They are illustrations, not promises: what AlbertCode does for you depends on the model you
-use, your repository, its tests and your settings. Any results we publish will say how they were measured.
+use, your repository, its tests and your settings. Published benchmark results are self-reported unless a
+report names who verified them independently, and each says how it was measured and what limits it.
 
 ## Accuracy of this information
 
