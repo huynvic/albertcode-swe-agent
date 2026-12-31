@@ -14,9 +14,9 @@ the rules below, so you can judge how far to trust it.
 1. **Every number has evidence.** A result is published only with its run date, the AlbertCode
    version, the model and its settings, the task list, and the per-task outcomes.
 2. **Self-reported and independently verified are kept apart.**
-   - **Self-reported**: we ran it. The report says so in its title and in the table above.
-   - **Independently verified**: someone outside the AlbertCode team ran it, or checked our
-     outputs against the benchmark's official harness. The report names who, and links their
+   - **Self-reported**: the project's developer, Huy Nguyen, ran it. The report says so in its title and in the table above.
+   - **Independently verified**: someone other than the project's developer ran it, or checked
+     its outputs against the benchmark's official harness. The report names who, and links their
      record.
 3. **The whole run counts.** Tasks that errored, timed out or were skipped count as unresolved. No
    task is quietly dropped, and no attempt is re-run until it passes, unless the report says so and

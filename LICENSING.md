@@ -15,9 +15,11 @@ AlbertCode SWE Agent product itself.**
 The AlbertCode SWE Agent application is proprietary software. That includes the installers and
 packages attached to this repository's releases, and everything they install.
 
-- It is licensed under the [AlbertCode SWE Agent End User Licence Agreement](EULA.md): free to
-  install and use, including at work. By installing or using it, you agree to that agreement. The
-  [Disclaimer](DISCLAIMER.md) and the [Privacy notice](PRIVACY.md) go with it.
+- It is licensed under the [AlbertCode SWE Agent End User Licence Agreement](EULA.md) and
+  is currently available without a platform access fee, including for use at work. By installing or
+  using it, you agree to that agreement. The [Disclaimer](DISCLAIMER.md) and the
+  [Privacy notice](PRIVACY.md) go with it.
+- Copyright © 2026 Huy Nguyen. All rights reserved.
 - Its source code is not in this repository.
 - It is not covered by the Apache License, CC BY 4.0, or any other licence in this repository.
 

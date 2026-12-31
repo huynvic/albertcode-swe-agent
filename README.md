@@ -29,6 +29,8 @@
 <a href="https://github.com/huynvic/albertcode-swe-agent/discussions">Community</a>
 </h3>
 
+<p><b>AlbertCode SWE</b> is an independent personal AI research and software engineering project created by Huy Nguyen in Australia, exploring autonomous coding agents, governed autonomy, software verification and human-in-the-loop artificial intelligence.</p>
+
 <br>
 
 <img src="assets/readme/screen-welcome.png" alt="The AlbertCode browser workspace's welcome screen: sessions in five projects down the side (portfolio, habit-tracker, weather-api, bakery-site and shop), the message box with its modes and model, where to pick up, the two human gates, and where to start." width="100%">
@@ -67,7 +69,8 @@
 [Troubleshooting](#troubleshooting)<br>
 [Privacy and security](#privacy-and-security)<br>
 [Benchmarks](#benchmarks)<br>
-[Documentation](#documentation) · [FAQ](#faq)
+[Documentation](#documentation) · [FAQ](#faq)<br>
+[Project Independence](#project-independence)
 
 </td>
 </tr>
@@ -96,9 +99,12 @@ what it will do and asks `Proceed? [Y/N]` before it changes anything. It install
 AlbertCode needs, including Python, for your user only. No pip, virtual environments or PATH
 editing. It takes a minute or two.
 
-AlbertCode is free to install and use. By installing or using it, you agree to its
-[End User Licence Agreement](EULA.md). AI output can be wrong: review and test every change before
-you accept it.
+AlbertCode SWE is currently available without a platform access fee. Users independently configure
+their preferred AI model providers through the Bring Your Own Key (BYOK) approach. Third-party
+provider charges may apply.
+
+By installing or using it, you agree to its [End User Licence Agreement](EULA.md). AI output can be
+wrong: review and test every change before you accept it.
 
 > [!TIP]
 > When it finishes, **open a new terminal**, then check it:
@@ -783,8 +789,8 @@ Linux, `%LOCALAPPDATA%\AlbertCode\install.log` on Windows.
 <tr>
 <td width="50%" valign="top">
 
-**Your code** goes only to the model provider you choose. With a local model, it never leaves your
-machine.
+**Your code** goes to the model provider you choose, and to any MCP servers you add. With a local
+model and no outside servers, it stays on your machine.
 
 **No account.** AlbertCode sends only an anonymous usage count, with no ID and nothing about you or
 your code, and `albertcode telemetry off` stops it. See [Privacy](PRIVACY.md#anonymous-usage-counts).
@@ -804,6 +810,19 @@ protection or your Linux keyring), and are never given to the commands AlbertCod
 See the [security model](docs/security.md) and [PRIVACY.md](PRIVACY.md). To report a
 vulnerability, follow [SECURITY.md](SECURITY.md). AI output can be wrong: the
 [Disclaimer](DISCLAIMER.md) says what AlbertCode can and cannot promise.
+
+### Responsible use
+
+AlbertCode SWE is intended for use with information and systems that users are authorised to access.
+Users are responsible for complying with applicable privacy, security, intellectual property and
+organisational requirements.
+
+Users should avoid processing confidential, classified, restricted or sensitive information without
+appropriate authorisation, safeguards and approved infrastructure.
+
+Commands you approve, and your project's own tests and builds, run with your permissions: the
+isolated copy keeps changes away from your files, but it isn't a sandbox. See
+[Limitations](docs/security.md#limitations).
 
 <br>
 
@@ -888,7 +907,7 @@ speed instead, direct mode skips the ceremony.
 
 <br>
 
-No. AlbertCode SWE Agent is a proprietary product. This repository is open: its documentation,
+No. AlbertCode SWE Agent is proprietary software. This repository is open: its documentation,
 installer, examples and benchmark methodology welcome contributions. See
 [the FAQ](docs/faq.md#is-albertcode-open-source).
 
@@ -899,9 +918,11 @@ installer, examples and benchmark methodology welcome contributions. See
 
 <br>
 
-No. AlbertCode is free to install and use, including at work, under its
-[End User Licence Agreement](EULA.md). You use your own model provider account, under that
-provider's terms, or a free local model.
+AlbertCode SWE is currently available without a platform access fee. Users independently configure
+their preferred AI model providers through the Bring Your Own Key (BYOK) approach. Third-party
+provider charges may apply.
+
+You can also use a local model, and the [End User Licence Agreement](EULA.md) covers use at work.
 
 </details>
 
@@ -926,10 +947,32 @@ provider's terms, or a free local model.
 
 <br>
 
+## Project Independence
+
+AlbertCode SWE is an independent personal project developed by Huy Nguyen in his private capacity.
+
+Development is undertaken during personal time, using personally owned equipment and privately
+funded resources.
+
+The project is pursued as a personal interest in artificial intelligence, software engineering,
+independent research, technical experimentation and knowledge sharing.
+
+AlbertCode SWE is developed independently of the creator's professional employment. It does not
+represent the views, policies, activities or official position of any employer, government agency or
+institution.
+
+No employer or institutional affiliation, endorsement, sponsorship or authorisation is expressed or
+implied.
+
+All published technical findings, implementations, experiments and evaluations are attributable to
+the individual creator unless otherwise acknowledged.
+
+<br>
+
 ## License
 
-AlbertCode SWE Agent is proprietary software, free to install and use under its
-[End User Licence Agreement](EULA.md). By installing or using it, you agree to that agreement. See
+AlbertCode SWE Agent is proprietary software, currently available without a platform access fee under
+its [End User Licence Agreement](EULA.md). By installing or using it, you agree to that agreement. See
 also the [Disclaimer](DISCLAIMER.md) and the [Privacy notice](PRIVACY.md). It
 isn't covered by the licences in this repository: code in this repository is
 [Apache-2.0](LICENSE), and its documentation is

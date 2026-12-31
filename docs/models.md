@@ -41,7 +41,7 @@ Start your model server, then connect **a model on your machine** with its addre
 | LM Studio | `http://localhost:1234/v1` |
 | vLLM | `http://localhost:8000/v1` |
 
-With a local model, your code never leaves your computer.
+With a local model, and no MCP servers that run elsewhere, your code stays on your computer.
 
 ## Choose a model
 
